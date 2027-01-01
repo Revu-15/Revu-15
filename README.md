@@ -27,13 +27,9 @@
 
 <br clear="right"/>
 
-<div align="center">
-<img src="./software.svg" width="32%" alt="Software Development"/>
-<img src="./ai.svg" width="32%" alt="Artificial Intelligence"/>
-<img src="./ml.svg" width="32%" alt="Machine Learning"/>
-</div>
-
 ## 🏛️ Experience
+
+<p align="center"><img src="./ai-card.svg" width="320" alt="Artificial Intelligence"/></p>
 
 | Role | Organisation | Duration | Highlights |
 |---|---|---|---|
@@ -43,6 +39,8 @@
 | **AI & Data Analytics Intern** | Edunet Foundation | Apr 2025 – May 2025 | Data preprocessing, supervised learning and visualisation |
 
 ## 🛠️ Tech Stack
+
+<p align="center"><img src="./software-card.svg" width="320" alt="Software Development"/></p>
 
 <div align="center">
 
@@ -60,6 +58,8 @@
 </div>
 
 ## 🚀 Featured Projects
+
+<p align="center"><img src="./ml-card.svg" width="320" alt="Machine Learning"/></p>
 
 <table>
 <tr>
