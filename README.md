@@ -27,6 +27,12 @@
 
 <br clear="right"/>
 
+<div align="center">
+<img src="./software.svg" width="32%" alt="Software Development"/>
+<img src="./ai.svg" width="32%" alt="Artificial Intelligence"/>
+<img src="./ml.svg" width="32%" alt="Machine Learning"/>
+</div>
+
 ## 🏛️ Experience
 
 | Role | Organisation | Duration | Highlights |
